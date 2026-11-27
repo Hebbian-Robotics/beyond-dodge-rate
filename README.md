@@ -4,7 +4,8 @@ Testing Humanoid Dodgeball Under Camera Failures
 
 Kingston Kuan¹, Samuel J Chew², Khai Loong Aw³, Brandon Ong¹ · ¹Hebbian Robotics · ²Carnegie Mellon University · ³Stanford University
 
-Accepted at [CoRL 2026 Workshop on RoboLetics](https://roboletics.github.io/corl2026/).
+Accepted at [CoRL 2026 Workshop on RoboLetics](https://roboletics.github.io/corl2026/)
+and [Humanoids 2026 Workshop on Trustworthy Humanoid Systems](https://humanoid-safety-assurance.paiagent.ai/humanoids2026).
 
 [Project page](https://hebbian-robotics.github.io/beyond-dodge-rate/) ·
 [Paper](paper/paper.pdf) · [Supplement](paper/supplement.pdf) ·
@@ -15,6 +16,8 @@ Accepted at [CoRL 2026 Workshop on RoboLetics](https://roboletics.github.io/corl
 
 ## Updates
 
+- **Nov 2026**: Paper accepted at the
+  [Humanoids 2026 Workshop on Trustworthy Humanoid Systems](https://humanoid-safety-assurance.paiagent.ai/humanoids2026).
 - **Nov 2026**: Paper accepted at
   [CoRL 2026 Workshop on RoboLetics](https://roboletics.github.io/corl2026/).
   Code, paper, demo video, π₂ weights and trial data released.
